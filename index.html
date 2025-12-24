@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BeFit Gym - Transform your body and mind with our state-of-the-art facilities and expert trainers. Join now for personal training, group classes, yoga, and more.">
+  <meta name="keywords" content="gym, fitness, personal training, yoga, workout, health">
+  <title>BeFit Gym </title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <a href="#home" class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6.5 6.5h11M6.5 17.5h11M4 12h16M2 9.5v5M22 9.5v5M6 7v10M18 7v10"/>
+        </svg>
+        <span>BeFit</span>
+      </a>
+      
+      <nav class="nav-desktop" id="nav-desktop">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#products">Shop</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      
+      <div class="header-actions">
+        <a href="#pricing" class="btn-skewed">Join Now</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile" id="nav-mobile">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#products">Shop</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a href="#pricing" class="btn-skewed mobile-cta">Join Now</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    
+    <img src="images/wave.svg" alt="" class="hero-wave">
+    
+    <div class="hero-content">
+      <h1 class="hero-title fitness-glow">FITNESS</h1>
+      
+      <div class="hero-image-container">
+        <img src="images/home-img.png" alt="Fitness athlete with arms spread showing strength" class="hero-image">
+        
+        <div class="hero-image-glow"></div>
+      </div>
+      
+      <!-- Stats badges -->
+      <div class="stat-badge stat-left">
+        <p class="stat-number">10+</p>
+        <p class="stat-label">Years Experience</p>
+      </div>
+      
+      <div class="stat-badge stat-right">
+        <p class="stat-number">1000+</p>
+        <p class="stat-label">Happy Members</p>
+      </div>
+    </div>
+    
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="about-glow about-glow-1"></div>
+    <div class="about-glow about-glow-2"></div>
+    
+    <div class="container about-grid">
+      <div class="about-content">
+        <span class="section-tag">
+          <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+          ABOUT US
+          <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+        </span>
+        
+        <h2 class="about-title">
+          Your Fitness Journey <br>
+          <span class="text-primary text-glow">Starts Here</span>
+        </h2>
+        
+        <p class="about-text">
+          Your fitness journey starts here. Take control, stay consistent, and become the strongest version of yourself. Commit today. See results tomorrow. Our state-of-the-art facilities and expert trainers are here to guide you every step of the way.
+        </p>
+        
+        <a href="#pricing" class="btn-primary-skewed glow-primary-sm">Join Now</a>
+        
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6.5 6.5h11M6.5 17.5h11M4 12h16M2 9.5v5M22 9.5v5M6 7v10M18 7v10"/></svg>
+            </div>
+            <p class="stat-card-number">10+</p>
+            <p class="stat-card-label">certified trainers</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <p class="stat-card-number">1K+</p>
+            <p class="stat-card-label">active members</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </div>
+            <p class="stat-card-number">10+</p>
+            <p class="stat-card-label">years experience</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+            </div>
+            <p class="stat-card-number">10K+</p>
+            <p class="stat-card-label">google reviews</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="about-images">
+        <div class="about-main-image">
+          <img src="images/about-img.png" alt="Fitness trainer with kettlebell">
+          <div class="about-image-glow"></div>
+        </div>
+       
+        <div class="about-decoration about-circle"></div>
+        <div class="about-decoration about-blur-1"></div>
+        <div class="about-decoration about-blur-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="services-glow services-glow-1"></div>
+    <div class="services-glow services-glow-2"></div>
+    
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag glow-text">
+          <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+          WHAT WE OFFER
+          <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+        </span>
+        <h2 class="section-title">Our <span class="text-primary text-glow">Services</span></h2>
+      </div>
+      
+      <div class="services-grid">
+        <div class="service-card" data-color="primary">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Personal Training</h3>
+            <p>Personal training provides one-on-one guidance tailored to your fitness goals and body needs.</p>
+            <a href="#pricing" class="service-link">Join Now <span>→</span></a>
+          </div>
+        </div>
+        
+        <div class="service-card" data-color="blue">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Group Training</h3>
+            <p>Group training offers a fun and motivating workout experience where you train with others.</p>
+            <a href="#pricing" class="service-link">Join Now <span>→</span></a>
+          </div>
+        </div>
+        
+        <div class="service-card" data-color="orange">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6-1.87 0-2.5 1.8-2.5 3.5 0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/></svg>
+            </div>
+            <h3>Treadmill</h3>
+            <p>Treadmill workouts improve heart health, burn calories, and increase stamina.</p>
+            <a href="#pricing" class="service-link">Join Now <span>→</span></a>
+          </div>
+        </div>
+        
+        <div class="service-card" data-color="purple">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 7.5a4.5 4.5 0 1 1 4.5 4.5M12 7.5A4.5 4.5 0 1 0 7.5 12M12 7.5V9m-4.5 3a4.5 4.5 0 1 0 4.5 4.5M7.5 12H9m7.5 0a4.5 4.5 0 1 1-4.5 4.5m4.5-4.5H15m-3 4.5V15"/></svg>
+            </div>
+            <h3>Yoga</h3>
+            <p>Yoga improves flexibility, balance, and inner calm through controlled movements and breathing.</p>
+            <a href="#pricing" class="service-link">Join Now <span>→</span></a>
+          </div>
+        </div>
+        
+        <div class="service-card" data-color="cyan">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Online Training</h3>
+            <p>Online training offers flexible, guided workouts you can follow anytime and anywhere.</p>
+            <a href="#pricing" class="service-link">Join Now <span>→</span></a>
+          </div>
+        </div>
+        
+        <div class="service-card" data-color="green">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z"/><path d="M10 2c1 .5 2 2 2 5"/></svg>
+            </div>
+            <h3>Diet and Tips</h3>
+            <p>A balanced diet and smart fitness tips play a key role in achieving lasting results.</p>
+            <a href="#pricing" class="service-link">Join Now <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="products">
+    <div class="products-glow products-glow-1"></div>
+    <div class="products-glow products-glow-2"></div>
+    
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag glow-text">
+          <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+          OUR STORE
+          <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+        </span>
+        <h2 class="section-title">Our <span class="text-primary text-glow">Shop</span></h2>
+      </div>
+      
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/pd-1.png" alt="Dumbbell">
+            <span class="product-sale">SALE</span>
+          </div>
+          <div class="product-info">
+            <h3>Dumbbell Set</h3>
+            <div class="product-price">
+              <span class="current-price">$49.99</span>
+              <span class="original-price">$69.99</span>
+            </div>
+            <button class="add-to-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/pd-9.png" alt="Yoga Matt">
+          </div>
+          <div class="product-info">
+            <h3>Yoga Matt</h3>
+            <div class="product-price">
+              <span class="current-price">$35.99</span>
+            </div>
+            <button class="add-to-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/pd-10.png" alt="Wrist Arm">
+          </div>
+          <div class="product-info">
+            <h3>Wrist Arm</h3>
+            <div class="product-price">
+              <span class="current-price">$9.99</span>
+            </div>
+            <button class="add-to-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/pd-3.png" alt="Gym Gloves">
+          </div>
+          <div class="product-info">
+            <h3>Gym Gloves</h3>
+            <div class="product-price">
+              <span class="current-price">$24.99</span>
+            </div>
+            <button class="add-to-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/pd-4.png" alt="Exercise Ball">
+          </div>
+          <div class="product-info">
+            <h3>Exercise Ball</h3>
+            <div class="product-price">
+              <span class="current-price">$29.99</span>
+            </div>
+            <button class="add-to-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/pd-5.png" alt="Treadmill">
+            <span class="product-sale">SALE</span>
+          </div>
+          <div class="product-info">
+            <h3>Treadmill</h3>
+            <div class="product-price">
+              <span class="current-price">$499.99</span>
+              <span class="original-price">$699.99</span>
+            </div>
+            <button class="add-to-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/pd-6.png" alt="Kettlebell">
+          </div>
+          <div class="product-info">
+            <h3>Kettlebell</h3>
+            <div class="product-price">
+              <span class="current-price">$39.99</span>
+            </div>
+            <button class="add-to-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/pd-7.png" alt="Protein Powder">
+          </div>
+          <div class="product-info">
+            <h3>Protein Powder</h3>
+            <div class="product-price">
+              <span class="current-price">$59.99</span>
+            </div>
+            
+           
+            
+            <button class="add-to-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section id="schedule" class="schedule">
+    <div class="container">
+      <h2 class="section-heading">Weekly Gym <span>Schedule</span></h2>
+      
+      <div class="schedule-grid">
+        <div class="schedule-day">
+          <div class="schedule-header">
+            <h3>Monday</h3>
+            <span>(7am - 10pm)</span>
+          </div>
+          <div class="schedule-workouts">
+            <p>Bench press</p>
+            <p>Incline press</p>
+            <p>Shoulder press</p>
+            <p>Side raises</p>
+            <p>Tricep dips</p>
+            <p>Front raises</p>
+            <p>Treadmill walk</p>
+          </div>
+        </div>
+        
+        <div class="schedule-day">
+          <div class="schedule-header">
+            <h3>Tuesday</h3>
+            <span>(7am - 10pm)</span>
+          </div>
+          <div class="schedule-workouts">
+            <p>Pull-ups</p>
+            <p>Barbell row</p>
+            <p>Cable row</p>
+            <p>Bicep curls</p>
+            <p>Hammer curls</p>
+            <p>Face pulls</p>
+            <p>Leg raise</p>
+          </div>
+        </div>
+        
+        <div class="schedule-day">
+          <div class="schedule-header">
+            <h3>Wednesday</h3>
+            <span>(7am - 10pm)</span>
+          </div>
+          <div class="schedule-workouts">
+            <p>Squats</p>
+            <p>Deadlift</p>
+            <p>Leg press</p>
+            <p>Lunges</p>
+            <p>Leg curl</p>
+            <p>Calf raise</p>
+            <p>Plank</p>
+          </div>
+        </div>
+        
+        <div class="schedule-day">
+          <div class="schedule-header">
+            <h3>Thursday</h3>
+            <span>(7am - 10pm)</span>
+          </div>
+          <div class="schedule-workouts">
+            <p>Jogging</p>
+            <p>Stretching</p>
+            <p>Foam roll</p>
+            <p>Body squats</p>
+            <p>Push-ups</p>
+            <p>Band pulls</p>
+            <p>Yoga</p>
+          </div>
+        </div>
+        
+        <div class="schedule-day">
+          <div class="schedule-header">
+            <h3>Friday</h3>
+            <span>(7am - 10pm)</span>
+          </div>
+          <div class="schedule-workouts">
+            <p>Pull-ups</p>
+            <p>Bench press</p>
+            <p>Barbell row</p>
+            <p>Dumbbell</p>
+            <p>Curl + dips</p>
+            <p>Face pulls</p>
+            <p>Abs circuit</p>
+          </div>
+        </div>
+        
+        <div class="schedule-day">
+          <div class="schedule-header">
+            <h3>Saturday</h3>
+            <span>(7am - 10pm)</span>
+          </div>
+          <div class="schedule-workouts">
+            <p>Battle ropes</p>
+            <p>Kettlebell</p>
+            <p>Jump rope</p>
+            <p>Burpees</p>
+            <p>Plank</p>
+            <p>Bicycle crunch</p>
+            <p>Side plank</p>
+          </div>
+        </div>
+        
+        <div class="schedule-day">
+          <div class="schedule-header">
+            <h3>Sunday</h3>
+            <span>(7am - 10pm)</span>
+          </div>
+          <div class="schedule-workouts">
+            <p>Walk</p>
+            <p>Stretch</p>
+            <p>Foam roll</p>
+            <p>Yoga flow</p>
+            <p>Breathing</p>
+            <p>Hydrate</p>
+            <p>Rest</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BMI Section -->
+  <section id="bmi" class="bmi">
+    <div class="container">
+      <h2 class="section-heading">Calculate Your <span>BMI</span></h2>
+      
+      <div class="bmi-content">
+        <div class="bmi-images">
+          <div class="bmi-image-before">
+            <img src="images/c1.png" alt="Before transformation">
+            <span class="bmi-label">Before</span>
+          </div>
+          <div class="bmi-image-after">
+            <img src="images/c2.png" alt="After transformation">
+            <span class="bmi-label bmi-label-primary">After</span>
+          </div>
+        </div>
+        
+        <div class="bmi-calculator">
+          <div class="bmi-result" id="bmi-result">
+            <p class="bmi-result-placeholder">Enter your details to calculate BMI</p>
+          </div>
+          
+          <div class="bmi-form">
+            <input type="number" id="weight" placeholder="Enter weight (kg)" class="bmi-input">
+            <input type="number" id="height" placeholder="Enter height (cm)" class="bmi-input">
+            <button class="btn-primary-skewed bmi-btn" onclick="calculateBMI()">Calculate BMI</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="reviews">
+    <div class="reviews-bg">
+      <img src="images/review-img.png" alt="" class="reviews-bg-image">
+      <div class="reviews-glow reviews-glow-1"></div>
+      <div class="reviews-glow reviews-glow-2"></div>
+    </div>
+    
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag glow-text">
+          <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+          TESTIMONIALS
+          <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+        </span>
+        <h2 class="section-title">Client's <span class="text-primary text-glow">Reviews</span></h2>
+      </div>
+      
+      <div class="reviews-slider" id="reviews-slider">
+        <div class="review-card active">
+          <div class="quote-icon">❝</div>
+          <p class="review-text">"Amazing gym with top-notch equipment and supportive trainers. I've transformed my body in just 3 months!"</p>
+          <div class="review-stars">★★★★★</div>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80" alt="John Doe">
+            <div>
+              <h4>John Doe</h4>
+              <p>Member since 2022</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="review-card">
+          <div class="quote-icon">❝</div>
+          <p class="review-text">"The group classes are incredibly motivating. Best decision I ever made joining this gym!"</p>
+          <div class="review-stars">★★★★★</div>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&auto=format&fit=crop&q=80" alt="Sarah Johnson">
+            <div>
+              <h4>Sarah Johnson</h4>
+              <p>Member since 2023</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="review-card">
+          <div class="quote-icon">❝</div>
+          <p class="review-text">"Professional trainers who really care about your progress. Highly recommend to everyone!"</p>
+          <div class="review-stars">★★★★★</div>
+          <div class="review-author">
+            <img src="images/pic-6.png" alt="nezko-jaan">
+            <div>
+              <h4>nezko-jaan</h4>
+              <p>Member since 2021</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="review-card">
+          <div class="quote-icon">❝</div>
+          <p class="review-text">"Clean facilities, great atmosphere, and amazing community. This gym has it all!"</p>
+          <div class="review-stars">★★★★☆</div>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&auto=format&fit=crop&q=80" alt="Emily Davis">
+            <div>
+              <h4>Emily Davis</h4>
+              <p>Member since 2023</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="review-card">
+          <div class="quote-icon">❝</div>
+          <p class="review-text">"The personal training program helped me achieve my dream physique. Thank you BeFit!"</p>
+          <div class="review-stars">★★★★★</div>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&auto=format&fit=crop&q=80" alt="David Wilson">
+            <div>
+              <h4>David Wilson</h4>
+              <p>Member since 2020</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="reviews-nav">
+        <button class="nav-btn" onclick="prevReview()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="reviews-dots" id="reviews-dots"></div>
+        <button class="nav-btn" onclick="nextReview()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2 class="section-heading">Choose Your <span>Plan</span></h2>
+      
+      <div class="pricing-toggle">
+        <button class="toggle-btn active" id="monthly-btn" onclick="togglePricing('monthly')">Monthly</button>
+        <button class="toggle-btn" id="yearly-btn" onclick="togglePricing('yearly')">Yearly <span class="save-badge">Save 15%</span></button>
+      </div>
+      
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Basic</h3>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="25" data-yearly="250">25</span>
+            <span class="period">/ <span class="period-text">mo</span></span>
+          </div>
+          <ul class="pricing-features">
+            <li class="included"><span class="check">✓</span> Gym access</li>
+            <li class="included"><span class="check">✓</span> Free locker</li>
+            <li class="included"><span class="check">✓</span> Group class</li>
+            <li class="not-included"><span class="cross">✕</span> Personal trainer</li>
+            <li class="not-included"><span class="cross">✕</span> Protein drinks</li>
+          </ul>
+          <a href="#contact" class="pricing-btn">Join Now</a>
+        </div>
+        
+        <div class="pricing-card popular">
+          <span class="popular-badge">
+            <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+            Most Popular
+          </span>
+          <h3>Standard</h3>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="50" data-yearly="500">50</span>
+            <span class="period">/ <span class="period-text">mo</span></span>
+          </div>
+          <ul class="pricing-features">
+            <li class="included"><span class="check">✓</span> Gym access</li>
+            <li class="included"><span class="check">✓</span> Free locker</li>
+            <li class="included"><span class="check">✓</span> Group class</li>
+            <li class="included"><span class="check">✓</span> Personal trainer</li>
+            <li class="not-included"><span class="cross">✕</span> Protein drinks</li>
+          </ul>
+          <a href="#contact" class="pricing-btn pricing-btn-primary">Join Now</a>
+        </div>
+        
+        <div class="pricing-card">
+          <h3>Premium</h3>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="150" data-yearly="1500">150</span>
+            <span class="period">/ <span class="period-text">mo</span></span>
+          </div>
+          <ul class="pricing-features">
+            <li class="included"><span class="check">✓</span> Gym access</li>
+            <li class="included"><span class="check">✓</span> Free locker</li>
+            <li class="included"><span class="check">✓</span> Group class</li>
+            <li class="included"><span class="check">✓</span> Personal trainer</li>
+            <li class="included"><span class="check">✓</span> Protein drinks</li>
+          </ul>
+          <a href="#contact" class="pricing-btn">Join Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="contact-bg">
+      <div class="contact-glow contact-glow-1"></div>
+      <div class="contact-glow contact-glow-2"></div>
+    </div>
+    
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">GET IN TOUCH</span>
+        <h2 class="section-title">Contact <span class="text-primary">Us</span></h2>
+      </div>
+      
+      <div class="contact-grid">
+        <div class="contact-image-section">
+          <img src="images/contact-img2.png" alt="Fitness trainer" class="contact-main-image">
+          
+          <div class="contact-cards">
+            <div class="contact-mini-card">
+              <div class="mini-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <p class="mini-card-label">Call Us</p>
+                <p class="mini-card-value">+1 234 567 890</p>
+              </div>
+            </div>
+            
+            <div class="contact-mini-card">
+              <div class="mini-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <p class="mini-card-label">Email</p>
+                <p class="mini-card-value">info@befit.com</p>
+              </div>
+            </div>
+            
+            <div class="contact-mini-card">
+              <div class="mini-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <p class="mini-card-label">Location</p>
+                <p class="mini-card-value">123 Fitness St</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="scrolling-text">
+            <div class="scrolling-text-inner">
+              <span>join now ⚡ free trial ⚡ get stronger ⚡ personal trainer ⚡ diet plans ⚡ strength training ⚡ </span>
+              <span>join now ⚡ free trial ⚡ get stronger ⚡ personal trainer ⚡ diet plans ⚡ strength training ⚡ </span>
+            </div>
+          </div>
+        </div>
+        
+        <form class="contact-form" id="contact-form">
+          <h3>Send us a Message</h3>
+          
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name *" required class="form-input">
+            <input type="tel" name="phone" placeholder="Phone Number" class="form-input">
+          </div>
+          
+          <div class="form-row">
+            <input type="email" name="email" placeholder="Email Address *" required class="form-input">
+            <select name="gender" class="form-input">
+              <option value="">Select Gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+          </div>
+          
+          <textarea name="message" placeholder="Your Message *" required class="form-textarea"></textarea>
+          
+          <button type="submit" class="contact-submit-btn">
+            Send Message
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Info Section -->
+  <section class="contact-info">
+    <div class="container">
+      <div class="contact-info-grid">
+        <div class="info-card">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <p class="info-label">Main Office</p>
+            <a href="#" class="info-value">Hargeisa Somaliland</a>
+          </div>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <p class="info-label">Our Number</p>
+            <a href="tel:063-8500002" class="info-value">063-8500002</a>
+          </div>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <div>
+            <p class="info-label">Our Email</p>
+            <a href="mailto:example@gmail.com" class="info-value">example@gmail.com</a>
+          </div>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          </div>
+          <div>
+            <p class="info-label">Any suggestions?</p>
+            <a href="#contact" class="info-value">Send feedback</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-bg">
+      <img src="images/footer-bg.jpg" alt="" class="footer-bg-image">
+      <div class="footer-overlay"></div>
+      <div class="footer-glow footer-glow-1"></div>
+      <div class="footer-glow footer-glow-2"></div>
+    </div>
+    
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6.5 6.5h11M6.5 17.5h11M4 12h16M2 9.5v5M22 9.5v5M6 7v10M18 7v10"/>
+            </svg>
+            <span>BeFit</span>
+          </a>
+          <p>Transform your body and mind with our state-of-the-art facilities and expert trainers.</p>
+          <p class="footer-hours">7:00 AM to 10:00 PM [daily]</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4>
+            <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+            Quick Links
+          </h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact">
+          <h4>
+            <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+            Contact Us
+          </h4>
+          <ul>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Jig-Jiga-Yar, 150 street, near mall
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              0638500002
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              info@befit.com
+            </li>
+          </ul>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4>
+            <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/></svg>
+            Newsletter
+          </h4>
+          <p>Subscribe to get updates on offers and fitness tips.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email" class="newsletter-input">
+            <button class="newsletter-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="social-links">
+          <a href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          </a>
+        </div>
+        
+        <p class="copyright">© 2025 <span class="text-primary">BeFit</span>. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
